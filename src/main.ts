@@ -7647,10 +7647,7 @@ function renderDesktopTopCapsuleBar(state: ManagerSnapshot): string {
           <button class="lg-topbar-chip ${desktopTab === "notes" ? "active" : ""}" data-desktop-tab="notes" type="button">${tHtml("笔记本")}</button>
           ${extTabsHtml}
           ${pluginsBridge ? `<button id="topbar-plugins-btn" class="lg-topbar-chip ${pluginsBridge.isPluginsModalOpen() ? "active" : ""}" title="${tHtml("AI 平台插件")}" type="button">🧩 ${tHtml("插件")}</button>` : ""}
-          <button id="topbar-thanks-btn" class="lg-topbar-chip thanks-chip ${modal.kind === "thanks" ? "active" : ""}" title="${tHtml("特别感谢 · 赞赏支持名单")}" type="button">♥ ${tHtml("特别感谢")}</button>
           ${renderSponsorsTopbarChip()}
-          ${renderWelfareTopbarChip()}
-          ${renderAnnouncementsTopbarBtn(false)}
           ${splitModeControlHtml}
         </div>
       </div>
